@@ -319,7 +319,7 @@ wifi:
 captive_portal:
 
 time:
-  - platform: sntp
+  - platform: homeassistant
     id: time_sntp
     timezone: "CET-1CEST,M3.5.0,M10.5.0/3"
     on_time:
