@@ -636,3 +636,15 @@ sensor:
     name: "WiFi jelszint"
     entity_category: diagnostic
     update_interval: 60s
+button:
+  - platform: template
+    name: "Napi fogyasztás nullázása"
+    icon: "mdi:restart"
+    on_press:
+      - sensor.total_daily_energy.reset: energy_daily
+
+  - platform: template
+    name: "Összes fogyasztás nullázása"
+    icon: "mdi:restart-alert"
+    on_press:
+      - sensor.integration.reset: energy_total
