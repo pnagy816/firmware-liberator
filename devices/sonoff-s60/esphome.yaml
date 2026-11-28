@@ -176,9 +176,9 @@ esphome:
 # and Wi-Fi. It names the release this image came out in, which cannot change,
 # so nothing of ours reaches an adopted device until its owner names a newer one.
 # update_firmware.py writes the release.
-dashboard_import:
-  package_import_url: github://pnagy816/firmware-liberator/devices/sonoff-s60/esphome.yaml
-  import_full_config: false
+#dashboard_import:
+#  package_import_url: github://pnagy816/firmware-liberator/devices/sonoff-s60/esphome.yaml
+#  import_full_config: false
 
 globals:
   - id: imprinted_ssid
