@@ -324,7 +324,7 @@ time:
     timezone: "CET-1CEST,M3.5.0,M10.5.0/3"
     on_time:
       - seconds: 0
-        minutes: 0
+        minutes: 48
         hours: 0
         then:
           - lambda: id(energy_daily_wh) = 0;
